@@ -1,0 +1,33 @@
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login-form__label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+.login-form__input {
+  margin-top: 4px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.login-form__input:focus {
+  outline: 2px solid #1b263b;
+}
+
+.login-form__submit {
+  padding: 12px;
+  background-color: #1b263b;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+}
+
+.login-form__submit:hover {
+  opacity: 0.9;
+}

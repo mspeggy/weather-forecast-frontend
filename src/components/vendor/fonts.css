@@ -1,0 +1,9 @@
+@font-face {
+font-family: 'Inter';
+src: url('./Inter-Regular.woff2') format('woff2');
+}
+
+
+body {
+font-family: Inter, Arial, sans-serif;
+}
