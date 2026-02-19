@@ -1,0 +1,33 @@
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.register-form__label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+.register-form__input {
+  margin-top: 4px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.register-form__input:focus {
+  outline: 2px solid #415a77;
+}
+
+.register-form__submit {
+  padding: 12px;
+  background-color: #415a77;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+}
+
+.register-form__submit:hover {
+  opacity: 0.9;
+}

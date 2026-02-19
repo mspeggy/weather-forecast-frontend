@@ -1,0 +1,21 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #0d1b2a;
+  color: #ffffff;
+}
+
+.footer__text {
+  font-size: 14px;
+}
+
+.footer__link {
+  color: #e0e1dd;
+  text-decoration: none;
+}
+
+.footer__link:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,77 @@
+.forecast-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.forecast-card:hover {
+  transform: translateY(-4px);
+}
+
+.forecast-card__header {
+  margin-bottom: 10px;
+}
+
+.forecast-card__city {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.forecast-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.forecast-card__date,
+.forecast-card__time {
+  font-size: 14px;
+  color: #555;
+  margin: 0;
+}
+
+.forecast-card__weather {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.forecast-card__emoji {
+  font-size: 28px;
+}
+
+.forecast-card__description {
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+.forecast-card__temperature {
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .forecast-card {
+    padding: 16px;
+  }
+
+  .forecast-card__temperature {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .forecast-card {
+    width: 100%;
+  }
+}
